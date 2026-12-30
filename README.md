@@ -18,7 +18,7 @@
 > explicitly relicensed the actively maintained version at the link above under
 > the **MIT License**.
 
-[![Zenodo DOI](https://zenodo.org/badge/184266412.svg)](https://zenodo.org/badge/latestdoi/184266412)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3763119.svg)](https://doi.org/10.5281/zenodo.3763119)
 
 Dynamic community detection method tracking persistent but transiently
 discontinuous communities in time window graphs.
