@@ -1,6 +1,23 @@
 MajorTrack
 ==========
 
+.. note:: **Archived Repository**
+
+   This repository is preserved in its original state for historical reference
+   and reproducibility of the associated scientific publications.
+   It is licensed under **GNU GPLv3**.
+
+   **New Home & Maintenance:** Active maintenance and further development have
+   been generously taken over by `T4D <https://t4d.ch>`_, and the source code
+   has moved to the dedicated organization repository:
+   `MajorTrack/MajorTrack <https://github.com/MajorTrack/majortrack>`_.
+   A heartfelt **thank you!** 🙏 to the T4D team for keeping MajorTrack alive
+   and driving it forward!
+
+   **License Change:** As the copyright holder, I (Jonas I. Liechti) have
+   explicitly relicensed the actively maintained version at the link above under
+   the **MIT License**.
+
 .. image:: https://zenodo.org/badge/184266412.svg
    :target: https://zenodo.org/badge/latestdoi/184266412
 

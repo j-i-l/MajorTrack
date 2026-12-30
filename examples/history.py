@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Jonas I. Liechti <j-i-l@t4d.ch>
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
 from copy import deepcopy
 from matplotlib import pyplot as plt
 import matplotlib.gridspec as gridspec
